@@ -1,0 +1,122 @@
+[
+  {
+    "id": "tiance",
+    "name": "天策",
+    "description": "大唐统管江湖之部队，武学实用霸道。",
+    "rollBonus": { "combat": 2, "survival": 2, "strength": 1 }
+  },
+  {
+    "id": "chunyang",
+    "name": "纯阳",
+    "description": "华山纯阳观，以气驭剑，万法自然。",
+    "rollBonus": { "insight": 2, "perception": 1, "combat": 1 }
+  },
+  {
+    "id": "wanhua",
+    "name": "万花",
+    "description": "秦岭青岩万花谷，医武双修，点穴截脉。",
+    "rollBonus": { "heal": 2, "insight": 2, "persuade": 1 }
+  },
+  {
+    "id": "qixiu",
+    "name": "七秀",
+    "description": "忆盈楼七秀坊，剑舞绝艺，曼华绝伦。",
+    "rollBonus": { "charm": 2, "agility": 1, "heal": 1 }
+  },
+  {
+    "id": "cangjian",
+    "name": "藏剑",
+    "description": "藏剑山庄，轻重二剑，以心为剑。",
+    "rollBonus": { "combat": 2, "strength": 1, "scout": 1 }
+  },
+  {
+    "id": "shaolin",
+    "name": "少林",
+    "description": "禅武结合，金刚护体，易筋洗髓。",
+    "rollBonus": { "survival": 2, "strength": 2, "insight": 1 }
+  },
+  {
+    "id": "wudu",
+    "name": "五毒",
+    "description": "苗疆五圣教，蛊毒控虫，诡秘莫测。",
+    "rollBonus": { "survival": 2, "perception": 1, "heal": 1 }
+  },
+  {
+    "id": "tangmen",
+    "name": "唐门",
+    "description": "蜀中唐门，暗器机关，千机百变。",
+    "rollBonus": { "scout": 2, "agility": 2, "combat": 1 }
+  },
+  {
+    "id": "mingjiao",
+    "name": "明教",
+    "description": "西域明教，日月之威，潜行暗杀，身化琉璃。",
+    "rollBonus": { "scout": 2, "agility": 2, "survival": 1 }
+  },
+  {
+    "id": "gaibang",
+    "name": "丐帮",
+    "description": "君山丐帮，降龙打狗，忠义为先，连击制敌。",
+    "rollBonus": { "combat": 2, "strength": 2, "survival": 1 }
+  },
+  {
+    "id": "cangyun",
+    "name": "苍云",
+    "description": "玄甲苍云军，刀盾一体，攻守兼备。",
+    "rollBonus": { "combat": 2, "survival": 2, "strength": 1 }
+  },
+  {
+    "id": "changge",
+    "name": "长歌",
+    "description": "千岛长歌门，琴剑相合，文武双全。",
+    "rollBonus": { "persuade": 2, "insight": 1, "charm": 1 }
+  },
+  {
+    "id": "badao",
+    "name": "霸刀",
+    "description": "太行霸刀山庄，北傲诀刚烈，刀势吞吐万里。",
+    "rollBonus": { "combat": 2, "strength": 2, "agility": 1 }
+  },
+  {
+    "id": "penglai",
+    "name": "蓬莱",
+    "description": "东海蓬莱，伞击驭雕，滞空逍遥。",
+    "rollBonus": { "agility": 2, "combat": 1, "perception": 2 }
+  },
+  {
+    "id": "lingxuege",
+    "name": "凌雪阁",
+    "description": "凌雪阁，链刃断水隐雷，刺杀护唐。",
+    "rollBonus": { "scout": 2, "combat": 2, "agility": 1 }
+  },
+  {
+    "id": "yantianzong",
+    "name": "衍天宗",
+    "description": "衍天宗传承阴阳家，魂灯符咒，占卜阵法。",
+    "rollBonus": { "insight": 2, "perception": 2, "heal": 1 }
+  },
+  {
+    "id": "beitianyaozong",
+    "name": "北天药宗",
+    "description": "北天药宗传嗣神农，百草卷药器兼具，普济仁心。",
+    "rollBonus": { "heal": 2, "survival": 2, "insight": 1 }
+  },
+  {
+    "id": "daozong",
+    "name": "刀宗",
+    "description": "刀宗谢云流，孤锋诀一击必杀，武技求极。",
+    "rollBonus": { "combat": 2, "strength": 1, "perception": 2 }
+  },
+  {
+    "id": "wanlingshanzhuang",
+    "name": "万灵山庄",
+    "description": "岭南万灵山庄，山海心诀，弓箭乘黄，守护生灵。",
+    "rollBonus": { "scout": 2, "survival": 1, "perception": 2 }
+  },
+  {
+    "id": "duanshi",
+    "name": "段氏",
+    "description": "南诏段氏，周天功化气为剑，指法折扇。",
+    "rollBonus": { "combat": 1, "agility": 2, "persuade": 2 }
+  }
+]

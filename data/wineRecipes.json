@@ -1,0 +1,72 @@
+[
+  {
+    "id": "strawberry_rice",
+    "name": "葡萄酒",
+    "ingredients": [
+      { "itemId": "fruit_strawberry", "count": 1 },
+      { "itemId": "veg_rice", "count": 1 }
+    ],
+    "outputItemId": "wine_grape",
+    "outputCount": 1
+  },
+  {
+    "id": "strawberry_wheat",
+    "name": "汾酒",
+    "ingredients": [
+      { "itemId": "fruit_strawberry", "count": 1 },
+      { "itemId": "veg_wheat", "count": 1 }
+    ],
+    "outputItemId": "wine_fenjiu",
+    "outputCount": 1
+  },
+  {
+    "id": "apple_rice",
+    "name": "女儿红",
+    "ingredients": [
+      { "itemId": "fruit_apple", "count": 1 },
+      { "itemId": "veg_rice", "count": 1 }
+    ],
+    "outputItemId": "wine_nverhong",
+    "outputCount": 1
+  },
+  {
+    "id": "apple_wheat",
+    "name": "玉露酒",
+    "ingredients": [
+      { "itemId": "fruit_apple", "count": 1 },
+      { "itemId": "veg_wheat", "count": 1 }
+    ],
+    "outputItemId": "wine_yulu",
+    "outputCount": 1
+  },
+  {
+    "id": "wheat_turnip",
+    "name": "高粱酒",
+    "ingredients": [
+      { "itemId": "veg_wheat", "count": 1 },
+      { "itemId": "veg_turnip", "count": 1 }
+    ],
+    "outputItemId": "wine_gaoliang",
+    "outputCount": 1
+  },
+  {
+    "id": "gourd_rice",
+    "name": "关外白酒",
+    "ingredients": [
+      { "itemId": "veg_gourd", "count": 1 },
+      { "itemId": "veg_rice", "count": 1 }
+    ],
+    "outputItemId": "wine_guanwBai",
+    "outputCount": 1
+  },
+  {
+    "id": "strawberry_apple",
+    "name": "状元红",
+    "ingredients": [
+      { "itemId": "fruit_strawberry", "count": 1 },
+      { "itemId": "fruit_apple", "count": 1 }
+    ],
+    "outputItemId": "wine_zhuangyuan",
+    "outputCount": 1
+  }
+]

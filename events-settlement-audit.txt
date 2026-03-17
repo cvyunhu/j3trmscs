@@ -1,0 +1,41 @@
+========== 事件结算审计（叙事与数值一致性候选） ==========
+
+--- 1. 带 roll 且失败事件文案暗示「失去物品」，但选项无 onFailCost ---
+共 2 条，建议补 onFailCost 并写 failFeedbackText
+  pre_08_warehouse [仓库区] 选项 ask_more -> pre_08_normal [就这些了]
+  pre_10_group_buy [小区团购] 选项 extra -> pre_10_normal [匀不了]
+
+--- 2. 带 roll 且成功事件文案暗示「获得/追回」，但选项与下一事件均无 reward ---
+共 27 条，建议在成功事件选项或 onSuccessReward 中补 reward
+  event_day_minus3_choice [末世前第三天] 选项 branch_8 -> event_daily_branch_8 [一日·8]
+  event_toilet_meet_merchant [厕所门口的游商] 选项 trade -> event_merchant_trade [和六爷的交易]
+  event_meet_merchant [遇见游商六爷] 选项 trade -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_flower_common -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_flower_rare -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_veg -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_fish -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_rice -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_eggplant -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_tomato -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_strawberry -> event_merchant_trade [和六爷的交易]
+  event_merchant_trade [和六爷的交易] 选项 sell_apple -> event_merchant_trade [和六爷的交易]
+  event_gaibang_daily [丐帮·心念] 选项 s4 -> event_gaibang_special_4 [散罢千金未束手，餐风吞酒不寂寥]
+  event_gaibang_daily [丐帮·心念] 选项 s15 -> event_gaibang_special_15 [餐风吞酒]
+  event_muqingrou_first_encounter [流民营边] 选项 help -> event_muqingrou_first_give [收下了]
+  event_kangyanbie_first_encounter [东海来的] 选项 help -> event_kangyanbie_first_give [收下了]
+  event_kangyanbie_hub [康宴别] 选项 end2 -> event_kangyanbie_ending_2 [结局·相见恨晚]
+  event_yuejiahe_first_encounter [旧册子旁的女子] 选项 help -> event_yuejiahe_first_give [收下了]
+  event_fangziyou_first_encounter [东海来的青年] 选项 help -> event_fangziyou_first_give [收下了]
+  event_fangziyou_hub [方子游] 选项 end2 -> event_fangziyou_ending_2 [结局·相见恨晚]
+  event_duanfangxun_first_encounter [流民营旁的青年] 选项 help -> event_duanfangxun_first_give [收下了]
+  event_duanfangxun_hub [段方旬] 选项 end2 -> event_duanfangxun_ending_2 [结局·相见恨晚]
+  event_duanyan_first_encounter [酒肆残址旁] 选项 help -> event_duanyan_first_give [收下了]
+  event_duanyan_hub [段宴] 选项 end2 -> event_duanyan_ending_2 [结局·相见恨晚]
+  event_mainline_hub [主线·剧情] 选项 ch1 -> event_mainline_1 [第一章·觉醒]
+  event_mainline_linwan_meet [再遇·林婉清] 选项 face -> event_mainline_linwan_face [打脸]
+  event_ending_entry [考虑结束征程] 选项 e12 -> event_choice_ending_12 [余粮]
+
+--- 3. _win/_get 事件文案暗示获得，但本事件选项无 reward ---
+共 0 条，建议在「走/撤/确定」等选项上补 reward
+
+以上为候选，需人工核对叙事后补 cost/reward 与 successFeedbackText/failFeedbackText。

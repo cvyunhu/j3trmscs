@@ -1,0 +1,42 @@
+[
+  {
+    "id": "calm",
+    "name": "勇猛香膏",
+    "ingredients": [
+      { "itemId": "flower_rose", "count": 1 },
+      { "itemId": "flower_lily", "count": 1 }
+    ],
+    "outputItemId": "perfume_calm",
+    "outputCount": 1
+  },
+  {
+    "id": "energy",
+    "name": "亲和香膏",
+    "ingredients": [
+      { "itemId": "flower_hydrangea", "count": 1 },
+      { "itemId": "flower_tulip", "count": 1 }
+    ],
+    "outputItemId": "perfume_energy",
+    "outputCount": 1
+  },
+  {
+    "id": "agility",
+    "name": "敏捷香膏",
+    "ingredients": [
+      { "itemId": "flower_morning_glory", "count": 1 },
+      { "itemId": "flower_glow_mushroom", "count": 1 }
+    ],
+    "outputItemId": "perfume_agility",
+    "outputCount": 1
+  },
+  {
+    "id": "mood_boost",
+    "name": "专注香膏",
+    "ingredients": [
+      { "itemId": "flower_lily_of_valley", "count": 1 },
+      { "itemId": "flower_butterfly_pea", "count": 1 }
+    ],
+    "outputItemId": "perfume_mood_boost",
+    "outputCount": 1
+  }
+]

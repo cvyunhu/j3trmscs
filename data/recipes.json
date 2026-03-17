@@ -1,0 +1,40 @@
+[
+  {
+    "id": "steamed_bass",
+    "name": "清蒸鲈鱼",
+    "ingredients": [{ "itemId": "fish_meat", "count": 1 }],
+    "results": [
+      { "quality": "delicious", "dishItemId": "dish_steamed_bass_delicious", "weight": 40 },
+      { "quality": "normal", "dishItemId": "dish_steamed_bass_normal", "weight": 40 },
+      { "quality": "bad", "dishItemId": "dish_steamed_bass_bad", "weight": 20 }
+    ]
+  },
+  {
+    "id": "spicy_greens",
+    "name": "辣炒青菜",
+    "ingredients": [{ "itemId": "veg_greens", "count": 1 }],
+    "results": [
+      { "quality": "delicious", "dishItemId": "dish_spicy_greens_delicious", "weight": 40 },
+      { "quality": "normal", "dishItemId": "dish_spicy_greens_normal", "weight": 40 },
+      { "quality": "bad", "dishItemId": "dish_spicy_greens_bad", "weight": 20 }
+    ]
+  },
+  {
+    "id": "fruit_stew",
+    "name": "炖果",
+    "ingredients": [{ "itemId": "fruit_strawberry", "count": 1 }, { "itemId": "fruit_apple", "count": 1 }],
+    "results": [
+      { "quality": "delicious", "dishItemId": "dish_fruit_stew_delicious", "weight": 35 },
+      { "quality": "normal", "dishItemId": "dish_fruit_stew_normal", "weight": 45 },
+      { "quality": "bad", "dishItemId": "dish_fruit_stew_bad", "weight": 20 }
+    ]
+  },
+  { "id": "wheat_porridge", "name": "麦粥", "ingredients": [{ "itemId": "veg_wheat", "count": 1 }], "results": [{ "quality": "delicious", "dishItemId": "dish_wheat_porridge_delicious", "weight": 40 }, { "quality": "normal", "dishItemId": "dish_wheat_porridge_normal", "weight": 40 }, { "quality": "bad", "dishItemId": "dish_wheat_porridge_bad", "weight": 20 }] },
+  { "id": "braised_turnip", "name": "炖芜菁", "ingredients": [{ "itemId": "veg_turnip", "count": 1 }], "results": [{ "quality": "delicious", "dishItemId": "dish_braised_turnip_delicious", "weight": 40 }, { "quality": "normal", "dishItemId": "dish_braised_turnip_normal", "weight": 40 }, { "quality": "bad", "dishItemId": "dish_braised_turnip_bad", "weight": 20 }] },
+  { "id": "gourd_soup", "name": "葫芦汤", "ingredients": [{ "itemId": "veg_gourd", "count": 1 }], "results": [{ "quality": "delicious", "dishItemId": "dish_gourd_soup_delicious", "weight": 40 }, { "quality": "normal", "dishItemId": "dish_gourd_soup_normal", "weight": 40 }, { "quality": "bad", "dishItemId": "dish_gourd_soup_bad", "weight": 20 }] },
+  { "id": "rice_ball", "name": "米饭", "ingredients": [{ "itemId": "veg_rice", "count": 1 }], "results": [{ "quality": "delicious", "dishItemId": "dish_rice_ball_delicious", "weight": 40 }, { "quality": "normal", "dishItemId": "dish_rice_ball_normal", "weight": 40 }, { "quality": "bad", "dishItemId": "dish_rice_ball_bad", "weight": 20 }] },
+  { "id": "braised_eggplant", "name": "烧茄子", "ingredients": [{ "itemId": "veg_eggplant", "count": 1 }], "results": [{ "quality": "delicious", "dishItemId": "dish_braised_eggplant_delicious", "weight": 40 }, { "quality": "normal", "dishItemId": "dish_braised_eggplant_normal", "weight": 40 }, { "quality": "bad", "dishItemId": "dish_braised_eggplant_bad", "weight": 20 }] },
+  { "id": "sugar_tomato", "name": "糖拌西红柿", "ingredients": [{ "itemId": "veg_tomato", "count": 1 }], "results": [{ "quality": "delicious", "dishItemId": "dish_sugar_tomato_delicious", "weight": 40 }, { "quality": "normal", "dishItemId": "dish_sugar_tomato_normal", "weight": 40 }, { "quality": "bad", "dishItemId": "dish_sugar_tomato_bad", "weight": 20 }] },
+  { "id": "strawberry_jam", "name": "草莓酱", "ingredients": [{ "itemId": "fruit_strawberry", "count": 1 }], "results": [{ "quality": "delicious", "dishItemId": "dish_strawberry_jam_delicious", "weight": 40 }, { "quality": "normal", "dishItemId": "dish_strawberry_jam_normal", "weight": 40 }, { "quality": "bad", "dishItemId": "dish_strawberry_jam_bad", "weight": 20 }] },
+  { "id": "stewed_apple", "name": "炖苹果", "ingredients": [{ "itemId": "fruit_apple", "count": 1 }], "results": [{ "quality": "delicious", "dishItemId": "dish_stewed_apple_delicious", "weight": 40 }, { "quality": "normal", "dishItemId": "dish_stewed_apple_normal", "weight": 40 }, { "quality": "bad", "dishItemId": "dish_stewed_apple_bad", "weight": 20 }] }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "male_adult",
+    "name": "成男",
+    "description": "体格健壮，力量与耐力见长。",
+    "rollBonus": { "combat": 1, "survival": 1, "strength": 2 }
+  },
+  {
+    "id": "female_adult",
+    "name": "成女",
+    "description": "沉稳从容，洞察与魅力出众。",
+    "rollBonus": { "persuade": 1, "insight": 2, "charm": 1 }
+  },
+  {
+    "id": "male_young",
+    "name": "少年",
+    "description": "身手敏捷，反应与运气不俗。",
+    "rollBonus": { "agility": 2, "luck": 1, "scout": 1 }
+  },
+  {
+    "id": "female_young",
+    "name": "少女",
+    "description": "灵巧聪慧，幸运与感知突出。",
+    "rollBonus": { "luck": 2, "perception": 1, "charm": 1 }
+  }
+]

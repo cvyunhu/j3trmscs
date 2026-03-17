@@ -1,0 +1,40 @@
+[
+  {
+    "id": "shelter",
+    "name": "私宅",
+    "description": "基础居所，可休息恢复体力与心情。",
+    "maxLevel": 3,
+    "upgradeCost": [{"itemId": "material_wood", "count": 5}, {"itemId": "material_iron", "count": 2}],
+    "dailyOutput": [{"itemId": "material_wood", "count": 1}],
+    "rollBonus": { "survival": 1 }
+  },
+  {
+    "id": "workshop",
+    "name": "工坊",
+    "description": "加工材料，可制作简单工具。",
+    "maxLevel": 2,
+    "upgradeCost": [{"itemId": "material_iron", "count": 4}, {"itemId": "material_wood", "count": 4}],
+    "dailyOutput": [{"itemId": "material_iron", "count": 1}],
+    "rollBonus": { "combat": 1 }
+  },
+  {
+    "id": "kitchen",
+    "name": "厨房",
+    "description": "用菜、果、鱼肉做成菜品，食用后可获得短期增益；存水烧开也能保证每日饮水。",
+    "maxLevel": 1,
+    "upgradeCost": [{"itemId": "material_wood", "count": 3}, {"itemId": "material_iron", "count": 1}],
+    "dailyOutput": [
+      {"itemId": "food_bread", "count": 1},
+      {"itemId": "water", "count": 1}
+    ],
+    "rollBonus": {}
+  },
+  {
+    "id": "well",
+    "name": "水井",
+    "description": "院里打的一口小井，末世里能出水就是命。每日可打一桶净水，省着用够活。",
+    "maxLevel": 1,
+    "dailyOutput": [{"itemId": "water", "count": 1}],
+    "rollBonus": {}
+  }
+]

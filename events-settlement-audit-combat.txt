@@ -1,0 +1,12 @@
+========== 事件结算审计（仅战斗事件 event_combat_*） ==========
+
+--- 1. 带 roll 且失败事件文案暗示「失去物品」，但选项无 onFailCost ---
+共 0 条，建议补 onFailCost 并写 failFeedbackText
+
+--- 2. 带 roll 且成功事件文案暗示「获得/追回」，但选项与下一事件均无 reward ---
+共 0 条，建议在成功事件选项或 onSuccessReward 中补 reward
+
+--- 3. _win/_get 事件文案暗示获得，但本事件选项无 reward ---
+共 0 条，建议在「走/撤/确定」等选项上补 reward
+
+以上为候选，需人工核对叙事后补 cost/reward 与 successFeedbackText/failFeedbackText。

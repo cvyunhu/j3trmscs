@@ -1,0 +1,22 @@
+========== 事件-选项-Roll-反馈 校验报告 ==========
+
+--- 1. 事件缺失/空文本（已排除重定向用 stub：event_*_roll、event_ending_done、event_*_random）---
+title 空或缺失: 0 条
+text 空或缺失: 0 条
+
+--- 2. 选项 text 空或缺失 ---
+共 0 条
+
+--- 3. 带 roll 选项缺少 successEventId 或 failEventId ---
+共 0 条
+
+--- 4. 带 roll 选项缺少 successFeedbackText 或 failFeedbackText ---
+共 0 条
+
+--- 5. 错误引用（nextEventId/successEventId/failEventId 指向不存在的事件 id）---
+共 0 条
+
+--- 6. 带 roll 但无任何成功/失败效果（建议运行 add-roll-success-fail-effects.mjs 补默认心情/体力）---
+共 0 条
+
+未发现缺失或错误引用。

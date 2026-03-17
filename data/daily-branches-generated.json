@@ -1,0 +1,2144 @@
+{
+  "options": [
+    {
+      "id": "branch_1",
+      "text": "心情不错，想出去透透气。",
+      "condition": {
+        "type": "moodMin",
+        "value": 70
+      },
+      "nextEventId": "event_daily_branch_1"
+    },
+    {
+      "id": "branch_2",
+      "text": "难得心情好，做点不一样的事。",
+      "condition": {
+        "type": "moodMin",
+        "value": 85
+      },
+      "nextEventId": "event_daily_branch_2"
+    },
+    {
+      "id": "branch_3",
+      "text": "心里堵得慌，想一个人静静。",
+      "condition": {
+        "type": "moodMax",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_3"
+    },
+    {
+      "id": "branch_4",
+      "text": "情绪低落，也许该换个环境。",
+      "condition": {
+        "type": "moodMax",
+        "value": 20
+      },
+      "nextEventId": "event_daily_branch_4"
+    },
+    {
+      "id": "branch_5",
+      "text": "体力充沛，今天多走几步。",
+      "condition": {
+        "type": "energyMin",
+        "value": 80
+      },
+      "nextEventId": "event_daily_branch_5"
+    },
+    {
+      "id": "branch_6",
+      "text": "精神头足，不如趁机多办点事。",
+      "condition": {
+        "type": "energyMin",
+        "value": 90
+      },
+      "nextEventId": "event_daily_branch_6"
+    },
+    {
+      "id": "branch_7",
+      "text": "浑身发沉，先找个地方歇歇。",
+      "condition": {
+        "type": "energyMax",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_7"
+    },
+    {
+      "id": "branch_8",
+      "text": "体力见底，不能再硬撑了。",
+      "condition": {
+        "type": "energyMax",
+        "value": 15
+      },
+      "nextEventId": "event_daily_branch_8"
+    },
+    {
+      "id": "branch_9",
+      "text": "肚子还饱，可以晚点再操心吃的。",
+      "condition": {
+        "type": "hungerMin",
+        "value": 60
+      },
+      "nextEventId": "event_daily_branch_9"
+    },
+    {
+      "id": "branch_10",
+      "text": "刚吃过，正好出去转转。",
+      "condition": {
+        "type": "hungerMin",
+        "value": 80
+      },
+      "nextEventId": "event_daily_branch_10"
+    },
+    {
+      "id": "branch_11",
+      "text": "饿得发慌，得先弄点吃的。",
+      "condition": {
+        "type": "hungerMax",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_11"
+    },
+    {
+      "id": "branch_12",
+      "text": "饥肠辘辘，别的事先放一放。",
+      "condition": {
+        "type": "hungerMax",
+        "value": 20
+      },
+      "nextEventId": "event_daily_branch_12"
+    },
+    {
+      "id": "branch_13",
+      "text": "身体还行，出去碰碰运气。",
+      "condition": {
+        "type": "healthMin",
+        "value": 90
+      },
+      "nextEventId": "event_daily_branch_13"
+    },
+    {
+      "id": "branch_14",
+      "text": "伤不碍事，今天还能动。",
+      "condition": {
+        "type": "healthMin",
+        "value": 75
+      },
+      "nextEventId": "event_daily_branch_14"
+    },
+    {
+      "id": "branch_15",
+      "text": "身上带伤，得找个安全处歇着。",
+      "condition": {
+        "type": "healthMax",
+        "value": 40
+      },
+      "nextEventId": "event_daily_branch_15"
+    },
+    {
+      "id": "branch_16",
+      "text": "伤得不轻，不能再折腾了。",
+      "condition": {
+        "type": "healthMax",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_16"
+    },
+    {
+      "id": "branch_17",
+      "text": "手头还有点金，去换点用得上的。",
+      "condition": {
+        "type": "goldMin",
+        "value": 10000
+      },
+      "nextEventId": "event_daily_branch_17"
+    },
+    {
+      "id": "branch_18",
+      "text": "金够用，今天可以大方一点。",
+      "condition": {
+        "type": "goldMin",
+        "value": 50000
+      },
+      "nextEventId": "event_daily_branch_18"
+    },
+    {
+      "id": "branch_19",
+      "text": "兜里沉甸甸的，心里也踏实几分。",
+      "condition": {
+        "type": "goldMin",
+        "value": 100000
+      },
+      "nextEventId": "event_daily_branch_19"
+    },
+    {
+      "id": "branch_20",
+      "text": "钱还够撑几天，先顾眼前。",
+      "condition": {
+        "type": "yuanMin",
+        "value": 100
+      },
+      "nextEventId": "event_daily_branch_20"
+    },
+    {
+      "id": "branch_21",
+      "text": "手头宽裕，可以稍微松口气。",
+      "condition": {
+        "type": "yuanMin",
+        "value": 300
+      },
+      "nextEventId": "event_daily_branch_21"
+    },
+    {
+      "id": "branch_22",
+      "text": "贺闲那边，也许该去打个照面。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_hexian",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_22"
+    },
+    {
+      "id": "branch_23",
+      "text": "和贺闲也算熟络了，顺路去看看。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_hexian",
+        "value": 50
+      },
+      "nextEventId": "event_daily_branch_23"
+    },
+    {
+      "id": "branch_24",
+      "text": "心里惦记着那个人，今日去寻他一寻。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_hexian",
+        "value": 70
+      },
+      "nextEventId": "event_daily_branch_24"
+    },
+    {
+      "id": "branch_25",
+      "text": "沐晴柔在附近的话，或许能帮上忙。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_muqingrou",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_25"
+    },
+    {
+      "id": "branch_26",
+      "text": "想见沐晴柔一面，说几句体己话。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_muqingrou",
+        "value": 50
+      },
+      "nextEventId": "event_daily_branch_26"
+    },
+    {
+      "id": "branch_27",
+      "text": "与她已有几分交心，今日想再陪她一程。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_muqingrou",
+        "value": 70
+      },
+      "nextEventId": "event_daily_branch_27"
+    },
+    {
+      "id": "branch_28",
+      "text": "苏大夫那儿，说不定能讨点药。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_doctor",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_28"
+    },
+    {
+      "id": "branch_29",
+      "text": "和苏大夫交情不浅，顺道去坐坐。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_doctor",
+        "value": 50
+      },
+      "nextEventId": "event_daily_branch_29"
+    },
+    {
+      "id": "branch_30",
+      "text": "白鹊若在，多个人多份照应。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_baique",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_30"
+    },
+    {
+      "id": "branch_31",
+      "text": "白鹊那人靠谱，今天想和他搭个伴。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_baique",
+        "value": 55
+      },
+      "nextEventId": "event_daily_branch_31"
+    },
+    {
+      "id": "branch_32",
+      "text": "姜棠那儿总有新鲜事，去瞧瞧。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_jiangtang",
+        "value": 35
+      },
+      "nextEventId": "event_daily_branch_32"
+    },
+    {
+      "id": "branch_33",
+      "text": "和姜棠说说话，心情能好不少。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_jiangtang",
+        "value": 60
+      },
+      "nextEventId": "event_daily_branch_33"
+    },
+    {
+      "id": "branch_34",
+      "text": "段宴在的话，路上不无聊。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_duanyan",
+        "value": 40
+      },
+      "nextEventId": "event_daily_branch_34"
+    },
+    {
+      "id": "branch_35",
+      "text": "想听段宴再讲一段戏，今日去寻他。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_duanyan",
+        "value": 65
+      },
+      "nextEventId": "event_daily_branch_35"
+    },
+    {
+      "id": "branch_36",
+      "text": "康宴别那小子，不知道在忙啥。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_kangyanbie",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_36"
+    },
+    {
+      "id": "branch_37",
+      "text": "月嘉禾常待的地方，去碰碰运气。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_yuejiahe",
+        "value": 35
+      },
+      "nextEventId": "event_daily_branch_37"
+    },
+    {
+      "id": "branch_38",
+      "text": "方子游鬼点子多，说不定能帮上忙。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_fangziyou",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_38"
+    },
+    {
+      "id": "branch_39",
+      "text": "段方旬稳重，有事可以找他商量。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_duanfangxun",
+        "value": 40
+      },
+      "nextEventId": "event_daily_branch_39"
+    },
+    {
+      "id": "branch_40",
+      "text": "秦风在附近的话，这一带会安全些。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_soldier",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_40"
+    },
+    {
+      "id": "branch_41",
+      "text": "心情不错，想出去透透气。",
+      "condition": {
+        "type": "moodMin",
+        "value": 70
+      },
+      "nextEventId": "event_daily_branch_41"
+    },
+    {
+      "id": "branch_42",
+      "text": "难得心情好，做点不一样的事。",
+      "condition": {
+        "type": "moodMin",
+        "value": 85
+      },
+      "nextEventId": "event_daily_branch_42"
+    },
+    {
+      "id": "branch_43",
+      "text": "心里堵得慌，想一个人静静。",
+      "condition": {
+        "type": "moodMax",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_43"
+    },
+    {
+      "id": "branch_44",
+      "text": "情绪低落，也许该换个环境。",
+      "condition": {
+        "type": "moodMax",
+        "value": 20
+      },
+      "nextEventId": "event_daily_branch_44"
+    },
+    {
+      "id": "branch_45",
+      "text": "体力充沛，今天多走几步。",
+      "condition": {
+        "type": "energyMin",
+        "value": 80
+      },
+      "nextEventId": "event_daily_branch_45"
+    },
+    {
+      "id": "branch_46",
+      "text": "精神头足，不如趁机多办点事。",
+      "condition": {
+        "type": "energyMin",
+        "value": 90
+      },
+      "nextEventId": "event_daily_branch_46"
+    },
+    {
+      "id": "branch_47",
+      "text": "浑身发沉，先找个地方歇歇。",
+      "condition": {
+        "type": "energyMax",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_47"
+    },
+    {
+      "id": "branch_48",
+      "text": "体力见底，不能再硬撑了。",
+      "condition": {
+        "type": "energyMax",
+        "value": 15
+      },
+      "nextEventId": "event_daily_branch_48"
+    },
+    {
+      "id": "branch_49",
+      "text": "肚子还饱，可以晚点再操心吃的。",
+      "condition": {
+        "type": "hungerMin",
+        "value": 60
+      },
+      "nextEventId": "event_daily_branch_49"
+    },
+    {
+      "id": "branch_50",
+      "text": "刚吃过，正好出去转转。",
+      "condition": {
+        "type": "hungerMin",
+        "value": 80
+      },
+      "nextEventId": "event_daily_branch_50"
+    },
+    {
+      "id": "branch_51",
+      "text": "饿得发慌，得先弄点吃的。",
+      "condition": {
+        "type": "hungerMax",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_51"
+    },
+    {
+      "id": "branch_52",
+      "text": "饥肠辘辘，别的事先放一放。",
+      "condition": {
+        "type": "hungerMax",
+        "value": 20
+      },
+      "nextEventId": "event_daily_branch_52"
+    },
+    {
+      "id": "branch_53",
+      "text": "身体还行，出去碰碰运气。",
+      "condition": {
+        "type": "healthMin",
+        "value": 90
+      },
+      "nextEventId": "event_daily_branch_53"
+    },
+    {
+      "id": "branch_54",
+      "text": "伤不碍事，今天还能动。",
+      "condition": {
+        "type": "healthMin",
+        "value": 75
+      },
+      "nextEventId": "event_daily_branch_54"
+    },
+    {
+      "id": "branch_55",
+      "text": "身上带伤，得找个安全处歇着。",
+      "condition": {
+        "type": "healthMax",
+        "value": 40
+      },
+      "nextEventId": "event_daily_branch_55"
+    },
+    {
+      "id": "branch_56",
+      "text": "伤得不轻，不能再折腾了。",
+      "condition": {
+        "type": "healthMax",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_56"
+    },
+    {
+      "id": "branch_57",
+      "text": "手头还有点金，去换点用得上的。",
+      "condition": {
+        "type": "goldMin",
+        "value": 10000
+      },
+      "nextEventId": "event_daily_branch_57"
+    },
+    {
+      "id": "branch_58",
+      "text": "金够用，今天可以大方一点。",
+      "condition": {
+        "type": "goldMin",
+        "value": 50000
+      },
+      "nextEventId": "event_daily_branch_58"
+    },
+    {
+      "id": "branch_59",
+      "text": "兜里沉甸甸的，心里也踏实几分。",
+      "condition": {
+        "type": "goldMin",
+        "value": 100000
+      },
+      "nextEventId": "event_daily_branch_59"
+    },
+    {
+      "id": "branch_60",
+      "text": "钱还够撑几天，先顾眼前。",
+      "condition": {
+        "type": "yuanMin",
+        "value": 100
+      },
+      "nextEventId": "event_daily_branch_60"
+    },
+    {
+      "id": "branch_61",
+      "text": "手头宽裕，可以稍微松口气。",
+      "condition": {
+        "type": "yuanMin",
+        "value": 300
+      },
+      "nextEventId": "event_daily_branch_61"
+    },
+    {
+      "id": "branch_62",
+      "text": "贺闲那边，也许该去打个照面。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_hexian",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_62"
+    },
+    {
+      "id": "branch_63",
+      "text": "和贺闲也算熟络了，顺路去看看。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_hexian",
+        "value": 50
+      },
+      "nextEventId": "event_daily_branch_63"
+    },
+    {
+      "id": "branch_64",
+      "text": "心里惦记着那个人，今日去寻他一寻。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_hexian",
+        "value": 70
+      },
+      "nextEventId": "event_daily_branch_64"
+    },
+    {
+      "id": "branch_65",
+      "text": "沐晴柔在附近的话，或许能帮上忙。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_muqingrou",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_65"
+    },
+    {
+      "id": "branch_66",
+      "text": "想见沐晴柔一面，说几句体己话。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_muqingrou",
+        "value": 50
+      },
+      "nextEventId": "event_daily_branch_66"
+    },
+    {
+      "id": "branch_67",
+      "text": "与她已有几分交心，今日想再陪她一程。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_muqingrou",
+        "value": 70
+      },
+      "nextEventId": "event_daily_branch_67"
+    },
+    {
+      "id": "branch_68",
+      "text": "苏大夫那儿，说不定能讨点药。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_doctor",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_68"
+    },
+    {
+      "id": "branch_69",
+      "text": "和苏大夫交情不浅，顺道去坐坐。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_doctor",
+        "value": 50
+      },
+      "nextEventId": "event_daily_branch_69"
+    },
+    {
+      "id": "branch_70",
+      "text": "白鹊若在，多个人多份照应。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_baique",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_70"
+    },
+    {
+      "id": "branch_71",
+      "text": "白鹊那人靠谱，今天想和他搭个伴。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_baique",
+        "value": 55
+      },
+      "nextEventId": "event_daily_branch_71"
+    },
+    {
+      "id": "branch_72",
+      "text": "姜棠那儿总有新鲜事，去瞧瞧。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_jiangtang",
+        "value": 35
+      },
+      "nextEventId": "event_daily_branch_72"
+    },
+    {
+      "id": "branch_73",
+      "text": "和姜棠说说话，心情能好不少。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_jiangtang",
+        "value": 60
+      },
+      "nextEventId": "event_daily_branch_73"
+    },
+    {
+      "id": "branch_74",
+      "text": "段宴在的话，路上不无聊。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_duanyan",
+        "value": 40
+      },
+      "nextEventId": "event_daily_branch_74"
+    },
+    {
+      "id": "branch_75",
+      "text": "想听段宴再讲一段戏，今日去寻他。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_duanyan",
+        "value": 65
+      },
+      "nextEventId": "event_daily_branch_75"
+    },
+    {
+      "id": "branch_76",
+      "text": "康宴别那小子，不知道在忙啥。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_kangyanbie",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_76"
+    },
+    {
+      "id": "branch_77",
+      "text": "月嘉禾常待的地方，去碰碰运气。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_yuejiahe",
+        "value": 35
+      },
+      "nextEventId": "event_daily_branch_77"
+    },
+    {
+      "id": "branch_78",
+      "text": "方子游鬼点子多，说不定能帮上忙。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_fangziyou",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_78"
+    },
+    {
+      "id": "branch_79",
+      "text": "段方旬稳重，有事可以找他商量。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_duanfangxun",
+        "value": 40
+      },
+      "nextEventId": "event_daily_branch_79"
+    },
+    {
+      "id": "branch_80",
+      "text": "秦风在附近的话，这一带会安全些。",
+      "condition": {
+        "type": "npcAffection",
+        "key": "npc_soldier",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_80"
+    },
+    {
+      "id": "branch_81",
+      "text": "心情不错，想出去透透气。",
+      "condition": {
+        "type": "moodMin",
+        "value": 70
+      },
+      "nextEventId": "event_daily_branch_81"
+    },
+    {
+      "id": "branch_82",
+      "text": "难得心情好，做点不一样的事。",
+      "condition": {
+        "type": "moodMin",
+        "value": 85
+      },
+      "nextEventId": "event_daily_branch_82"
+    },
+    {
+      "id": "branch_83",
+      "text": "心里堵得慌，想一个人静静。",
+      "condition": {
+        "type": "moodMax",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_83"
+    },
+    {
+      "id": "branch_84",
+      "text": "情绪低落，也许该换个环境。",
+      "condition": {
+        "type": "moodMax",
+        "value": 20
+      },
+      "nextEventId": "event_daily_branch_84"
+    },
+    {
+      "id": "branch_85",
+      "text": "体力充沛，今天多走几步。",
+      "condition": {
+        "type": "energyMin",
+        "value": 80
+      },
+      "nextEventId": "event_daily_branch_85"
+    },
+    {
+      "id": "branch_86",
+      "text": "精神头足，不如趁机多办点事。",
+      "condition": {
+        "type": "energyMin",
+        "value": 90
+      },
+      "nextEventId": "event_daily_branch_86"
+    },
+    {
+      "id": "branch_87",
+      "text": "浑身发沉，先找个地方歇歇。",
+      "condition": {
+        "type": "energyMax",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_87"
+    },
+    {
+      "id": "branch_88",
+      "text": "体力见底，不能再硬撑了。",
+      "condition": {
+        "type": "energyMax",
+        "value": 15
+      },
+      "nextEventId": "event_daily_branch_88"
+    },
+    {
+      "id": "branch_89",
+      "text": "肚子还饱，可以晚点再操心吃的。",
+      "condition": {
+        "type": "hungerMin",
+        "value": 60
+      },
+      "nextEventId": "event_daily_branch_89"
+    },
+    {
+      "id": "branch_90",
+      "text": "刚吃过，正好出去转转。",
+      "condition": {
+        "type": "hungerMin",
+        "value": 80
+      },
+      "nextEventId": "event_daily_branch_90"
+    },
+    {
+      "id": "branch_91",
+      "text": "饿得发慌，得先弄点吃的。",
+      "condition": {
+        "type": "hungerMax",
+        "value": 30
+      },
+      "nextEventId": "event_daily_branch_91"
+    },
+    {
+      "id": "branch_92",
+      "text": "饥肠辘辘，别的事先放一放。",
+      "condition": {
+        "type": "hungerMax",
+        "value": 20
+      },
+      "nextEventId": "event_daily_branch_92"
+    },
+    {
+      "id": "branch_93",
+      "text": "身体还行，出去碰碰运气。",
+      "condition": {
+        "type": "healthMin",
+        "value": 90
+      },
+      "nextEventId": "event_daily_branch_93"
+    },
+    {
+      "id": "branch_94",
+      "text": "伤不碍事，今天还能动。",
+      "condition": {
+        "type": "healthMin",
+        "value": 75
+      },
+      "nextEventId": "event_daily_branch_94"
+    },
+    {
+      "id": "branch_95",
+      "text": "身上带伤，得找个安全处歇着。",
+      "condition": {
+        "type": "healthMax",
+        "value": 40
+      },
+      "nextEventId": "event_daily_branch_95"
+    },
+    {
+      "id": "branch_96",
+      "text": "伤得不轻，不能再折腾了。",
+      "condition": {
+        "type": "healthMax",
+        "value": 25
+      },
+      "nextEventId": "event_daily_branch_96"
+    },
+    {
+      "id": "branch_97",
+      "text": "手头还有点金，去换点用得上的。",
+      "condition": {
+        "type": "goldMin",
+        "value": 10000
+      },
+      "nextEventId": "event_daily_branch_97"
+    },
+    {
+      "id": "branch_98",
+      "text": "金够用，今天可以大方一点。",
+      "condition": {
+        "type": "goldMin",
+        "value": 50000
+      },
+      "nextEventId": "event_daily_branch_98"
+    },
+    {
+      "id": "branch_99",
+      "text": "兜里沉甸甸的，心里也踏实几分。",
+      "condition": {
+        "type": "goldMin",
+        "value": 100000
+      },
+      "nextEventId": "event_daily_branch_99"
+    },
+    {
+      "id": "branch_100",
+      "text": "钱还够撑几天，先顾眼前。",
+      "condition": {
+        "type": "yuanMin",
+        "value": 100
+      },
+      "nextEventId": "event_daily_branch_100"
+    }
+  ],
+  "events": [
+    {
+      "id": "event_daily_branch_1",
+      "title": "一日·1",
+      "text": "风吹过废墟，你站在断墙边愣了一会儿。末世里还能有一刻心静，已是奢侈。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_2",
+      "title": "一日·2",
+      "text": "你忽然想起上辈子死前的那个傍晚。这一次，你还在。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_3",
+      "title": "一日·3",
+      "text": "远处有人生火，烟飘过来。你没靠近，只是多看了两眼。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_4",
+      "title": "一日·4",
+      "text": "墙角开了一小丛野花。你蹲下去看了很久。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_5",
+      "title": "一日·5",
+      "text": "有人喊你的名字。回头时，阳光刺眼。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_6",
+      "title": "一日·6",
+      "text": "今天什么都没发生。没有怪物，没有抢夺。你几乎不习惯。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_7",
+      "title": "一日·7",
+      "text": "你找到半瓶没开封的水，喝了一口。甜。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_8",
+      "title": "一日·8",
+      "text": "路上遇见一个孩子，把最后一块干粮塞给了他。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_9",
+      "title": "一日·9",
+      "text": "你靠在墙根歇脚，听见自己的心跳。还活着。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_10",
+      "title": "一日·10",
+      "text": "有人从身后拍你肩膀。你转身，看见一张熟悉的脸。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_11",
+      "title": "一日·11",
+      "text": "雨后的空气里有泥土味。你深吸一口气。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_12",
+      "title": "一日·12",
+      "text": "你在一面破镜前站住，看了看自己。还好，还是个人样。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_13",
+      "title": "一日·13",
+      "text": "远处传来琴声。你循声走了一段，又停步。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_14",
+      "title": "一日·14",
+      "text": "今天你救了一个人。对方没道谢，但点了点头。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_15",
+      "title": "一日·15",
+      "text": "你坐在台阶上，看云从头顶飘过。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_16",
+      "title": "一日·16",
+      "text": "有人递给你一块饼。你掰了一半还回去。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_17",
+      "title": "一日·17",
+      "text": "你路过一片废墟，听见里面有动静。最后你选择绕开。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_18",
+      "title": "一日·18",
+      "text": "今天你说了很多话。末世以来第一次。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_19",
+      "title": "一日·19",
+      "text": "你找到一本残破的日记，读了几页，又放下。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_20",
+      "title": "一日·20",
+      "text": "夕阳把影子拉得很长。你踩着影子往回走。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_21",
+      "title": "一日·21",
+      "text": "有人问你讨水。你给了。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_22",
+      "title": "一日·22",
+      "text": "你在一棵枯树下坐了一下午。什么都没想。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_23",
+      "title": "一日·23",
+      "text": "风吹来一张旧报纸，你捡起来看了一眼日期。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_24",
+      "title": "一日·24",
+      "text": "你听见有人在哭。你没有过去。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_25",
+      "title": "一日·25",
+      "text": "今天你笑了一次。不记得为什么。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_26",
+      "title": "一日·26",
+      "text": "你帮人搬了一箱东西。对方塞给你一把刀。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_27",
+      "title": "一日·27",
+      "text": "你站在路口，不知该往左还是往右。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_28",
+      "title": "一日·28",
+      "text": "有人叫你一起走。你摇头。今天想一个人。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_29",
+      "title": "一日·29",
+      "text": "你看见一只野猫。它看了你一眼，跑了。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_30",
+      "title": "一日·30",
+      "text": "你在一面墙上写了几个字，又涂掉。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_31",
+      "title": "一日·31",
+      "text": "今天你想起了一个人。上辈子欠他一句对不起。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_32",
+      "title": "一日·32",
+      "text": "你找到一块干净的地方，躺下看天。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_33",
+      "title": "一日·33",
+      "text": "有人从你身边跑过，喊着什么。你没听清。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_34",
+      "title": "一日·34",
+      "text": "你在一堆杂物里翻出一张照片。看了很久。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_35",
+      "title": "一日·35",
+      "text": "你分给了陌生人半瓶水。对方鞠了一躬。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_36",
+      "title": "一日·36",
+      "text": "今天你走了很远。脚底磨出了泡。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_37",
+      "title": "一日·37",
+      "text": "你听见远处有打斗声。你换了一条路。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_38",
+      "title": "一日·38",
+      "text": "你在一扇破门前站住。推开门，里面空无一人。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_39",
+      "title": "一日·39",
+      "text": "有人问你有没有药。你没有。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_40",
+      "title": "一日·40",
+      "text": "你蹲在河边洗了把脸。水很凉。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_41",
+      "title": "一日·41",
+      "text": "今天你什么都没做。只是发呆。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_42",
+      "title": "一日·42",
+      "text": "你路过一片菜地。已经荒了。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_43",
+      "title": "一日·43",
+      "text": "有人和你搭话。你应付了几句。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_44",
+      "title": "一日·44",
+      "text": "你找到一支笔，在手上写了一行字。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_45",
+      "title": "一日·45",
+      "text": "风吹过来，你闭了闭眼。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_46",
+      "title": "一日·46",
+      "text": "今天你帮人指了路。对方道了谢。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_47",
+      "title": "一日·47",
+      "text": "你在一堵墙下发现几株野菜。拔了带走。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_48",
+      "title": "一日·48",
+      "text": "有人从背后抱住你。你僵了一瞬，然后放松下来。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_49",
+      "title": "一日·49",
+      "text": "你听见有人在唱歌。跑调的。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_50",
+      "title": "一日·50",
+      "text": "今天你拒绝了一个人。心里有点堵。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_51",
+      "title": "一日·51",
+      "text": "你站在高处，看脚下的废墟。渺小。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_52",
+      "title": "一日·52",
+      "text": "有人递给你一根烟。你没接。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_53",
+      "title": "一日·53",
+      "text": "你在一本旧书里夹了一片叶子。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_54",
+      "title": "一日·54",
+      "text": "雨开始下。你躲进一间破屋。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_55",
+      "title": "一日·55",
+      "text": "今天你做了一个决定。不知道对不对。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_56",
+      "title": "一日·56",
+      "text": "你听见有人喊救命。你握紧了手里的刀。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_57",
+      "title": "一日·57",
+      "text": "你在一面镜子里看见自己。陌生。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_58",
+      "title": "一日·58",
+      "text": "有人拍了拍你的肩。你回头。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_59",
+      "title": "一日·59",
+      "text": "你找到一张地图。用笔标了一个点。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_60",
+      "title": "一日·60",
+      "text": "风吹乱了你的头发。你没管。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_61",
+      "title": "一日·61",
+      "text": "今天你哭了一次。没人看见。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_62",
+      "title": "一日·62",
+      "text": "你在一棵树下发现一具尸骨。鞠了一躬。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_63",
+      "title": "一日·63",
+      "text": "有人问你叫什么。你说了。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_64",
+      "title": "一日·64",
+      "text": "你在一堵墙上画了一个圈。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_65",
+      "title": "一日·65",
+      "text": "夕阳西下。你往回走。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_66",
+      "title": "一日·66",
+      "text": "今天你救了自己一次。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_67",
+      "title": "一日·67",
+      "text": "你听见远处有笑声。你愣了一下。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_68",
+      "title": "一日·68",
+      "text": "你在一堆废铁里翻出一把还能用的刀。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_69",
+      "title": "一日·69",
+      "text": "有人和你并肩走了一段。没说话。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_70",
+      "title": "一日·70",
+      "text": "你找到一封信。没拆。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_71",
+      "title": "一日·71",
+      "text": "风吹来一张纸。你捡起来。上面有字。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_72",
+      "title": "一日·72",
+      "text": "今天你做了一个梦。醒来时忘了大半。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_73",
+      "title": "一日·73",
+      "text": "你路过一间破庙。进去拜了拜。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_74",
+      "title": "一日·74",
+      "text": "有人叫你名字。声音很熟。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_75",
+      "title": "一日·75",
+      "text": "你在一口井边坐了一会儿。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_76",
+      "title": "一日·76",
+      "text": "雨停了。天边有一道虹。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_77",
+      "title": "一日·77",
+      "text": "今天你想起了一个承诺。还没兑现。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_78",
+      "title": "一日·78",
+      "text": "你听见有人在吵架。你绕开了。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_79",
+      "title": "一日·79",
+      "text": "你在一本书里找到一张照片。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_80",
+      "title": "一日·80",
+      "text": "有人塞给你一个馒头。你咬了一口。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_81",
+      "title": "一日·81",
+      "text": "你站在桥头，看水流过。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_82",
+      "title": "一日·82",
+      "text": "风吹过来。你裹紧了衣服。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_83",
+      "title": "一日·83",
+      "text": "今天你笑了一次。真的。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_84",
+      "title": "一日·84",
+      "text": "你在一间空屋里发现了一盏灯。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_85",
+      "title": "一日·85",
+      "text": "有人问你从哪里来。你没答。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_86",
+      "title": "一日·86",
+      "text": "你找到一支笛子。吹了一声。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_87",
+      "title": "一日·87",
+      "text": "夕阳把一切都染成金色。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_88",
+      "title": "一日·88",
+      "text": "今天你走错了一条路。又绕回来。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_89",
+      "title": "一日·89",
+      "text": "你听见有人在念诗。你停步听了一会儿。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_90",
+      "title": "一日·90",
+      "text": "你在一面旗子下站住。旗子破了。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_91",
+      "title": "一日·91",
+      "text": "有人递给你一碗汤。你喝了。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_92",
+      "title": "一日·92",
+      "text": "你找到一块石头。上面有字。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_93",
+      "title": "一日·93",
+      "text": "雨又下了。你没躲。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_94",
+      "title": "一日·94",
+      "text": "今天你帮人挡了一刀。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_95",
+      "title": "一日·95",
+      "text": "你路过一片坟地。放慢脚步。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_96",
+      "title": "一日·96",
+      "text": "有人问你有没有见过某某。你说没有。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_97",
+      "title": "一日·97",
+      "text": "你在一棵树上刻了一个字。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_98",
+      "title": "一日·98",
+      "text": "风吹落一片叶子。你接住了。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_99",
+      "title": "一日·99",
+      "text": "今天你做了一个选择。不后悔。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    },
+    {
+      "id": "event_daily_branch_100",
+      "title": "一日·100",
+      "text": "你听见有人在哭。你走近了些。",
+      "options": [
+        {
+          "id": "ok",
+          "text": "继续。",
+          "nextEventId": "event_day_end"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "npc_hexian": {
+    "jianghu": [
+      { "type": "letter", "title": "路过", "body": "废墟边练剑，一切如常。若路过，可来坐。\n——贺闲" },
+      { "type": "gift", "title": "半块干粮", "body": "多了。\n——贺闲", "reward": { "itemId": "food_bread", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "琴", "body": "琴坏了，弦还留着。末世里能听我弹的人不多。\n——贺闲" },
+      { "type": "gift", "title": "粗茶", "body": "没有好茶。将就。\n——贺闲", "reward": { "itemId": "water", "count": 1 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "长歌门", "body": "当年在长歌门时，师兄弟常在月下练琴。如今只剩我一个。你若愿意，可来听。\n——贺闲" },
+      { "type": "gift", "title": "伤药", "body": "你的。上次落我这儿了。\n——贺闲", "reward": { "itemId": "medicine_common", "count": 1 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "天道轩", "body": "父亲的仇、官场的浊，世道崩了都成了空。但有些事不会忘。你不一样。\n——贺闲" },
+      { "type": "gift", "title": "剑穗", "body": "父亲的遗物。你收着。若遇险，我会尽量赶到。\n——贺闲", "reward": { "itemId": "material_wood", "count": 2 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "幽兰", "body": "父亲教的曲。你是第二个听我弹完的人。末世路长，你若愿意，可以常一起走。\n——贺闲" },
+      { "type": "gift", "title": "字谱", "body": "你若想学，按谱练。有错我帮你指。\n——贺闲", "reward": { "itemId": "food_bread", "count": 2 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "琴与命", "body": "末世不知还有多长。若有一日我走在你前头，那琴……你替我收着。不会的。一起活下去。\n——贺闲" },
+      { "type": "gift", "title": "断弦", "body": "父亲琴上掉的。送你一截。\n——贺闲", "reward": { "itemId": "medicine_common", "count": 2 } }
+    ]
+  },
+  "npc_baique": {
+    "jianghu": [
+      { "type": "letter", "title": "天策", "body": "曾属天策府天杀营。这一带若需要护卫，可以找我。\n——白鹊" },
+      { "type": "gift", "title": "水囊", "body": "多备一份。\n——白鹊", "reward": { "itemId": "water", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "安西", "body": "母亲……不知还在不在拔换城。末世之后音信全断。你若有事，可来寻我。\n——白鹊" },
+      { "type": "gift", "title": "干粮", "body": "天策习惯，多带一份。\n——白鹊", "reward": { "itemId": "food_bread", "count": 1 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "捕蝉", "body": "当年入关勤王，后来被借调天策府。那些日子我仍记得。\n——白鹊" },
+      { "type": "gift", "title": "军牌", "body": "旧物。若遇险，我会尽量赶到。\n——白鹊", "reward": { "itemId": "material_iron", "count": 1 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "屠狼", "body": "当年江湖盛传屠狼侠士，我的任务就是暗中护他。断后被擒，是你们和天策府同袍救的我。\n——白鹊" },
+      { "type": "gift", "title": "枪穗", "body": "白将军当年给的。你收着。\n——白鹊", "reward": { "itemId": "medicine_common", "count": 1 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "使命", "body": "天策府散了，我仍守着那时的念想。你是我在这世道里，为数不多愿意信的人。\n——白鹊" },
+      { "type": "gift", "title": "双枪", "body": "不能真给你枪。这块铁你拿去防身。\n——白鹊", "reward": { "itemId": "material_iron", "count": 2 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "生死", "body": "双枪在侧，人在身畔。末世里，这便是生死不离。\n——白鹊" },
+      { "type": "gift", "title": "旧军牌", "body": "若有一日我走在你前头，这枪穗……你替我收着。不会的。\n——白鹊", "reward": { "itemId": "water", "count": 2 } }
+    ]
+  },
+  "npc_jiangtang": {
+    "jianghu": [
+      { "type": "letter", "title": "小花轩", "body": "以前在晟江开小花轩的。末世了花坊没了，花还能送。路过随时来拿一枝。\n——姜棠" },
+      { "type": "gift", "title": "一枝花", "body": "废墟里捡的，还能看。\n——姜棠", "reward": { "itemId": "flower_rose", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "快乐", "body": "可令你快乐？我就爱听人讲那些快意恩仇。有江湖趣事记得来讲给我。\n——姜棠" },
+      { "type": "gift", "title": "花种", "body": "撒哪儿都能活。你也试试。\n——姜棠", "reward": { "itemId": "seed_rose", "count": 1 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "浪迹", "body": "末世了江湖没了，但浪迹还在。一起走？\n——姜棠" },
+      { "type": "gift", "title": "百合", "body": "淡淡香。末世里还能闻到，算幸运。\n——姜棠", "reward": { "itemId": "flower_lily", "count": 1 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "故事", "body": "你故事里的江湖和我见过的不太一样。但和你走的这一程，我很喜欢。\n——姜棠" },
+      { "type": "gift", "title": "绣球", "body": "一团团的，让废墟没那么冷。\n——姜棠", "reward": { "itemId": "flower_hydrangea", "count": 1 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "笑意", "body": "不再刻意追寻快乐了。和你在一起时，笑意会自然而然漾在眼里。\n——姜棠" },
+      { "type": "gift", "title": "一包花种", "body": "一起撒下的。末世路长，有个伴才好。\n——姜棠", "reward": { "itemId": "seed_lily", "count": 1 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "生死不离", "body": "末世里能一起撒花种、一起浪迹的人，便是生死不离。你算一个。\n——姜棠" },
+      { "type": "gift", "title": "一路繁花", "body": "若干年后走在这条路上的人，会拥有一路绵延的快乐。我们一起撒下的。\n——姜棠", "reward": { "itemId": "flower_tulip", "count": 1 } }
+    ]
+  },
+  "npc_muqingrou": {
+    "jianghu": [
+      { "type": "letter", "title": "陈留", "body": "陈留人，曾在万花谷学过两年医。末世后流落至此。若有伤患可来找我。\n——沐晴柔" },
+      { "type": "gift", "title": "伤药", "body": "自己配的，治外伤用得着。\n——沐晴柔", "reward": { "itemId": "medicine_common", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "紫晴姐", "body": "医术多是紫晴姐教的。在万花谷那两年，是此生最无忧的时光。如今山河不复，是再无机会了。\n——沐晴柔" },
+      { "type": "gift", "title": "干粮", "body": "一人行走多有不便。还好遇到了你。\n——沐晴柔", "reward": { "itemId": "food_bread", "count": 1 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "弟弟妹妹", "body": "修武、修容不知如今在哪儿。有麻烦才能有惦念。你若远行，记得时常带信。\n——沐晴柔" },
+      { "type": "gift", "title": "虎头佩囊", "body": "我们四人一人一个。阿兄的那个……只有它像新的一般。\n——沐晴柔", "reward": { "itemId": "medicine_common", "count": 2 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "相州", "body": "相州决战时我是朔方军行军医师。那次弃的是阿兄。我原以为自己已经习惯。\n——沐晴柔" },
+      { "type": "gift", "title": "长命面", "body": "今日是我生辰。可愿陪我一起吃？\n——沐晴柔", "reward": { "itemId": "food_bread", "count": 2 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "交心", "body": "还好有你这个可以交心的朋友。有麻烦才能有惦念。所以若有需要之处，请不要客气。\n——沐晴柔" },
+      { "type": "gift", "title": "伤药包", "body": "你若是远行，记得时常带信。杳无音信太让人害怕。\n——沐晴柔", "reward": { "itemId": "medicine_common", "count": 2 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "余生", "body": "末世不知还有多长。余下的路，我想和你一起走。人世繁苦，能有一人可交心可惦念，便是生死不离。\n——沐晴柔" },
+      { "type": "gift", "title": "家", "body": "修武、修容若还在，应该会喜欢你。如今你在这儿，便算有家。\n——沐晴柔", "reward": { "itemId": "water", "count": 2 } }
+    ]
+  },
+  "npc_kangyanbie": {
+    "jianghu": [
+      { "type": "letter", "title": "东海康家", "body": "我东海洞天福地康家来的。末世后流落至此，正好在这片地头多做几件扬名立万的大事！好兄弟有难同当有福同享。\n——康宴别" },
+      { "type": "gift", "title": "干粮", "body": "有福同享！吃吧别客气。\n——康宴别", "reward": { "itemId": "food_bread", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "爹娘", "body": "爹娘年轻时喜欢游历东海诸岛，每次回来都带奇珍异草。后来他们进列印山采秋胡草，遇上了霸天……再也没能回来。\n——康宴别" },
+      { "type": "gift", "title": "分你一半", "body": "好兄弟嘛。\n——康宴别", "reward": { "itemId": "food_bread", "count": 2 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "霸天", "body": "成人礼考核就是杀霸天。我连续三年都没过。后来在好兄弟相助下终于成了！\n——康宴别" },
+      { "type": "gift", "title": "洞天福地", "body": "末世了也不知道岛上还剩多少。这点你先拿着。\n——康宴别", "reward": { "itemId": "seed_strawberry", "count": 1 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "爷爷", "body": "东海血战，爷爷死于月泉淮之手。我带着他留下的信物赴中原学艺。如今该我护着大家了。好兄弟，有你一起我不怕。\n——康宴别" },
+      { "type": "gift", "title": "好酒", "body": "六爷那儿换的。一起喝一口，暖身。\n——康宴别", "reward": { "itemId": "wine_fenjiu", "count": 1 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "成长", "body": "重要的并不是报仇，而是向着目标前进时的成长。只要一路上有你相伴，便不会再害怕。\n——康宴别" },
+      { "type": "gift", "title": "有粪球一起捡", "body": "好兄弟有难同当有福同享，有粪球一起捡！末世再长，咱们一起扛。\n——康宴别", "reward": { "itemId": "food_bread", "count": 3 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "生死不离", "body": "好兄弟，末世再长咱们一起扛。生死不离。\n——康宴别" },
+      { "type": "gift", "title": "生辰", "body": "这次轮到我陪你过生辰了。祝你年年都有好酒好肉好朋友！\n——康宴别", "reward": { "itemId": "wine_gaoliang", "count": 1 } }
+    ]
+  },
+  "npc_yuejiahe": {
+    "jianghu": [
+      { "type": "letter", "title": "月朔门", "body": "月嘉禾，月朔门副门主。门主不在，宗门零落。债主该找月泉淮，别找我。坐吧。\n——月嘉禾" },
+      { "type": "gift", "title": "旧册", "body": "月朔门实录。末世了也舍不得丢。\n——月嘉禾", "reward": { "itemId": "food_bread", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "母亲", "body": "母亲勉力支撑月朔门，守住的只有尊严二字。她把我当继承人养，熟读实录、熟记各家武学。\n——月嘉禾" },
+      { "type": "gift", "title": "实录", "body": "各家武学烂熟于心。可我不爱练。天赋怎么用，自己说了算。\n——月嘉禾", "reward": { "itemId": "water", "count": 1 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "师兄", "body": "师兄闻千瞬赴东海追查月泉淮。宗门事务全丢给我。我散漫不善管理，月朔门债台高筑。\n——月嘉禾" },
+      { "type": "gift", "title": "册子", "body": "母亲让我熟读的。你若想听武学原理，我可以讲。\n——月嘉禾", "reward": { "itemId": "medicine_common", "count": 1 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "答案", "body": "你在这世道里漂泊这么多年，能告诉我吗——人生的方向，天赋该用在何处？若不知，便一起找。\n——月嘉禾" },
+      { "type": "gift", "title": "南娜延", "body": "西城月神有个小名，南娜延。这名字别人都不知道，我只告诉你。\n——月嘉禾", "reward": { "itemId": "flower_glow_mushroom", "count": 1 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "担子", "body": "师兄不归，担子全在我身上。可你若愿意听，我便多说几句。母亲、尊严、天赋自己说了算。\n——月嘉禾" },
+      { "type": "gift", "title": "他山月", "body": "他山之月，也可替朝晖。心中一轮苍山月，愿与可信之人同看。\n——月嘉禾", "reward": { "itemId": "seed_butterfly_pea", "count": 1 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "生死不离", "body": "月朔门实录，母亲让我熟读。天赋怎么用自己说了算。和你一起找，也算一种答案。末世再长，愿与你生死不离。\n——月嘉禾" },
+      { "type": "gift", "title": "苍山月", "body": "他山之月，也可替朝晖。愿与你共担。\n——月嘉禾", "reward": { "itemId": "flower_butterfly_pea", "count": 1 } }
+    ]
+  },
+  "npc_fangziyou": {
+    "jianghu": [
+      { "type": "letter", "title": "东海小霸王", "body": "方子游，蓬莱少门主！末世后流落至此，正好闯荡闯荡。有事尽管找我。\n——方子游" },
+      { "type": "gift", "title": "鱼", "body": "钓的。分你一条。\n——方子游", "reward": { "itemId": "fish_meat", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "爷爷", "body": "爷爷带我环游四海长大的。十一岁偷船独渡墟海回蓬莱，拜了伯祖方乾为师。\n——方子游" },
+      { "type": "gift", "title": "海风", "body": "东海来的。这点心意。\n——方子游", "reward": { "itemId": "water", "count": 2 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "谢采", "body": "霸王擂最后一天，谢采叛出东海。我赴中原就是为了寻他的踪迹。末世降临东海零落，这条线还没断。\n——方子游" },
+      { "type": "gift", "title": "辞乡", "body": "宴别赴中原时我送过他一把伞，叫辞乡。遮风挡雨。\n——方子游", "reward": { "itemId": "material_wood", "count": 2 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "林文", "body": "还有人……曾让我想送一把伞。林文。洞天福地岛林家。这些事我只跟你说。\n——方子游" },
+      { "type": "gift", "title": "一起闯", "body": "赴中原寻谢采，是我没放下的执念。但重要的不是一个人扛。和你一起闯荡，也算在寻那条路。\n——方子游", "reward": { "itemId": "food_bread", "count": 2 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "东海", "body": "东海小霸王，末世了也挡不住。末世再长，有你一起闯，不孤单。\n——方子游" },
+      { "type": "gift", "title": "华铤", "body": "伯祖授我华铤剑。这截铁你拿去，当个念想。\n——方子游", "reward": { "itemId": "material_iron", "count": 2 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "生死不离", "body": "爷爷带我环游四海，伯祖授我华铤剑；霸王擂夺魁，赴中原寻谢采。可这一路若没有你，便少了最重要的一程。东海小霸王，末世再长，也愿与你生死不离。\n——方子游" },
+      { "type": "gift", "title": "伴", "body": "可你才是末世里一起闯的伴。生死不离。\n——方子游", "reward": { "itemId": "fish_meat", "count": 2 } }
+    ]
+  },
+  "npc_duanfangxun": {
+    "jianghu": [
+      { "type": "letter", "title": "段氏", "body": "段氏段方旬。末世后流落至此，力所能及之事仍会做。坐。\n——段方旬" },
+      { "type": "gift", "title": "干粮", "body": "有福同享。\n——段方旬", "reward": { "itemId": "food_bread", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "马场", "body": "父亲打理段氏马场，性情温和。我随他出入马场，还没马背高就学会了骑马。黄昏疾驰苍山洱海，自在如风。\n——段方旬" },
+      { "type": "gift", "title": "玉烛扇", "body": "段氏旧物，随身带着。\n——段方旬", "reward": { "itemId": "water", "count": 1 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "天龙寺", "body": "与父深谈后主动请命寄宿天龙寺。从此收敛天性，课业武学苛求完美。伯父亲授一阳指。不背弃该承担之责。\n——段方旬" },
+      { "type": "gift", "title": "他山月", "body": "他山之月，也可替朝晖。荒漠沙暴中曾以枯木在沙上画苍山月赠人。\n——段方旬", "reward": { "itemId": "medicine_common", "count": 1 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "化名方旬", "body": "当年隐去段姓，化名方旬游历西域、大唐、吐蕃。带着段氏今后走向何方之问，结交江湖好汉。浩气穆玄英等皆曾有一面之缘。\n——段方旬" },
+      { "type": "gift", "title": "以退为进", "body": "以退为进、庇佑百姓。末世了力所能及之事仍会做。\n——段方旬", "reward": { "itemId": "food_bread", "count": 2 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "苍山月", "body": "心中一轮苍山月，愿与你同看。他山之月也可替朝晖。末世再长，力所能及之事共担。\n——段方旬" },
+      { "type": "gift", "title": "扇骨", "body": "他山月。段氏众人所赠。末世了仍随身。\n——段方旬", "reward": { "itemId": "material_wood", "count": 2 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "生死不离", "body": "段氏今后走向何方——化名方旬游历时所带之问。和你一起走的这条路，便是其中一种答案。末世再长，愿与你生死不离。\n——段方旬" },
+      { "type": "gift", "title": "他山月", "body": "他山之月，也可替朝晖。愿与你力所能及之事共担。\n——段方旬", "reward": { "itemId": "water", "count": 2 } }
+    ]
+  },
+  "npc_duanyan": {
+    "jianghu": [
+      { "type": "letter", "title": "神剑宫", "body": "神剑宫段宴，长嬴扇。讨债的找错人了。末世了酒没了戏还得演。坐。\n——段宴" },
+      { "type": "gift", "title": "半块干粮", "body": "有福同享。\n——段宴", "reward": { "itemId": "food_bread", "count": 1 } }
+    ],
+    "xiangjian": [
+      { "type": "letter", "title": "祖母", "body": "自小由祖母董伽遥青教养。善知人心、善谋人事，根子是祖母给的。祖母若在，大概会说你这人值得交。\n——段宴" },
+      { "type": "gift", "title": "扇", "body": "长嬴扇。末世了也随身带着。\n——段宴", "reward": { "itemId": "water", "count": 1 } }
+    ],
+    "cema": [
+      { "type": "letter", "title": "父亲", "body": "父亲段俭宴，霄汉神剑。当年他死后头七，江湖好友来访，我才知他另一面。顿悟：不喜的是他甘于病痛束缚、埋没一生。\n——段宴" },
+      { "type": "gift", "title": "伏龙阳焰", "body": "没酒了，扇子都懒得叫。以酒为献则龙吟止。这点你拿去。\n——段宴", "reward": { "itemId": "wine_fenjiu", "count": 1 } }
+    ],
+    "gandan": [
+      { "type": "letter", "title": "南诏第一公子", "body": "南诏第一公子是演出来的。以黄金做骨、以名利垒砌的，我早看透了。和你，不演。\n——段宴" },
+      { "type": "gift", "title": "酒", "body": "戏演得再好，也有不想演的时候。但跟你，不演也行。\n——段宴", "reward": { "itemId": "wine_gaoliang", "count": 1 } }
+    ],
+    "moni": [
+      { "type": "letter", "title": "家主大选", "body": "当年乾元二年段慎思宣布大选新任家主，我被推为候选。不在乎第一世家名头，但不能漠视段氏隐于江湖末流。和你，该争则争。\n——段宴" },
+      { "type": "gift", "title": "长嬴扇", "body": "戏散了，人还在。末世再长，生死不离。\n——段宴", "reward": { "itemId": "food_bread", "count": 2 } }
+    ],
+    "shengsi": [
+      { "type": "letter", "title": "生死不离", "body": "段氏隐于末流与否，我至少要确认未来不是庸才。和你一起争的这条路，便是我的答案。戏散了人还在。末世再长，生死不离。\n——段宴" },
+      { "type": "gift", "title": "伏龙阳焰", "body": "以酒为献则龙吟止。没酒了扇子都懒得叫。这壶送你。\n——段宴", "reward": { "itemId": "wine_nverhong", "count": 1 } }
+    ]
+  }
+}

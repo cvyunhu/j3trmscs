@@ -1,0 +1,22 @@
+[
+  { "id": "seed_rose", "name": "玫瑰种子", "type": "flower", "growHours": 12, "yieldItemId": "flower_rose", "yieldCount": 1 },
+  { "id": "seed_lily", "name": "百合种子", "type": "flower", "growHours": 10, "yieldItemId": "flower_lily", "yieldCount": 1 },
+  { "id": "seed_hydrangea", "name": "绣球花种子", "type": "flower", "growHours": 2, "yieldItemId": "flower_hydrangea", "yieldCount": 1 },
+  { "id": "seed_tulip", "name": "郁金香种子", "type": "flower", "growHours": 6, "yieldItemId": "flower_tulip", "yieldCount": 1 },
+  { "id": "seed_morning_glory", "name": "牵牛花种子", "type": "flower", "growHours": 8, "yieldItemId": "flower_morning_glory", "yieldCount": 1 },
+  { "id": "seed_glow_mushroom", "name": "荧光菌孢子", "type": "flower", "growHours": 12, "yieldItemId": "flower_glow_mushroom", "yieldCount": 1 },
+  { "id": "seed_butterfly_pea", "name": "羽扇蝶豆花种子", "type": "flower", "growHours": 15, "yieldItemId": "flower_butterfly_pea", "yieldCount": 1 },
+  { "id": "seed_lily_of_valley", "name": "铃兰种子", "type": "flower", "growHours": 72, "yieldItemId": "flower_lily_of_valley", "yieldCount": 1 },
+
+  { "id": "seed_wheat", "name": "麦子种子", "type": "vegetable", "growHours": 18, "yieldItemId": "veg_wheat", "yieldCount": 2 },
+  { "id": "seed_greens", "name": "青菜种子", "type": "vegetable", "growHours": 12, "yieldItemId": "veg_greens", "yieldCount": 2 },
+  { "id": "seed_turnip", "name": "芜菁种子", "type": "vegetable", "growHours": 6, "yieldItemId": "veg_turnip", "yieldCount": 2 },
+  { "id": "seed_gourd", "name": "葫芦种子", "type": "vegetable", "growHours": 24, "yieldItemId": "veg_gourd", "yieldCount": 2 },
+
+  { "id": "seed_rice", "name": "水稻种子", "type": "grain", "growHours": 24, "yieldItemId": "veg_rice", "yieldCount": 2 },
+  { "id": "seed_eggplant", "name": "茄子种子", "type": "vegetable", "growHours": 12, "yieldItemId": "veg_eggplant", "yieldCount": 2 },
+  { "id": "seed_tomato", "name": "西红柿种子", "type": "vegetable", "growHours": 14, "yieldItemId": "veg_tomato", "yieldCount": 2 },
+  { "id": "seed_strawberry", "name": "草莓种子", "type": "fruit", "growHours": 8, "yieldItemId": "fruit_strawberry", "yieldCount": 1 },
+  { "id": "seed_apple", "name": "苹果种子", "type": "fruit", "growHours": 48, "yieldItemId": "fruit_apple", "yieldCount": 1 }
+]
+

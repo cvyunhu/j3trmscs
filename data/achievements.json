@@ -1,0 +1,597 @@
+[
+  {
+    "id": "ach_first_roll",
+    "name": "初试身手",
+    "description": "完成第一次骰子判定。",
+    "condition": {
+      "type": "flag",
+      "key": "first_roll_done"
+    },
+    "reward": {
+      "itemId": "food_bread",
+      "count": 1
+    }
+  },
+  {
+    "id": "ach_survive_3",
+    "name": "三日求生",
+    "description": "存活至末世降临后第3天。",
+    "condition": {
+      "type": "dayReached",
+      "day": 3
+    },
+    "reward": {
+      "itemId": "food_bread",
+      "count": 3
+    }
+  },
+  {
+    "id": "ach_home_level2",
+    "name": "安身之所",
+    "description": "将任意建筑升至2级。",
+    "condition": {
+      "type": "buildingLevel",
+      "level": 2
+    },
+    "reward": {
+      "itemId": "material_iron",
+      "count": 3
+    }
+  },
+  {
+    "id": "ach_friend_20",
+    "name": "萍水相逢",
+    "description": "与任意NPC好感度达到20。",
+    "condition": {
+      "type": "npcAffection",
+      "value": 20
+    },
+    "reward": {
+      "itemId": "food_bread",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_items_10",
+    "name": "小有积蓄",
+    "description": "背包内物品种类达到10种。",
+    "condition": {
+      "type": "itemTypes",
+      "count": 10
+    },
+    "reward": {
+      "itemId": "food_bread",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_met_doctor",
+    "name": "结识苏茗",
+    "description": "与万花弟子苏茗相识并得到其帮助。",
+    "condition": {
+      "type": "flag",
+      "key": "met_doctor"
+    },
+    "reward": {
+      "itemId": "medicine_common",
+      "count": 1
+    }
+  },
+  {
+    "id": "ach_met_soldier",
+    "name": "结识秦风",
+    "description": "与天策残兵秦风并肩作战。",
+    "condition": {
+      "type": "flag",
+      "key": "met_soldier"
+    },
+    "reward": {
+      "itemId": "food_bread",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_roll_master",
+    "name": "骰子达人",
+    "description": "累计完成5次骰子判定。",
+    "condition": {
+      "type": "rollCount",
+      "min": 5
+    },
+    "reward": {
+      "itemId": "food_bread",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_survive_30",
+    "name": "幸存者",
+    "description": "存活至末世降临后第30天。",
+    "condition": {
+      "type": "dayReached",
+      "day": 30
+    },
+    "reward": {
+      "itemId": "medicine_common",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_goodwill",
+    "name": "善缘",
+    "description": "与任意NPC好感度达到40。",
+    "condition": {
+      "type": "npcAffection",
+      "value": 40
+    },
+    "reward": {
+      "itemId": "water",
+      "count": 3
+    }
+  },
+  {
+    "id": "ach_ending_perfect",
+    "name": "圆满结局",
+    "description": "达成圆满结局。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_perfect"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_rescued",
+    "name": "绝处逢生",
+    "description": "曾在生死一线被基地或异能者所救。",
+    "condition": {
+      "type": "flagAny",
+      "keys": [
+        "rescued_by_base",
+        "rescued_by_heterogen"
+      ]
+    },
+    "reward": {
+      "itemId": "medicine_common",
+      "count": 1
+    }
+  },
+  {
+    "id": "ach_villain_face_slapped",
+    "name": "前世之仇",
+    "description": "当众揭穿林婉清。",
+    "condition": {
+      "type": "flag",
+      "key": "villain_face_slapped"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_villain_spared",
+    "name": "以德报怨",
+    "description": "给林婉清一次机会。",
+    "condition": {
+      "type": "flag",
+      "key": "villain_spared"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_survive_7",
+    "name": "七日求生",
+    "description": "存活至末世降临后第7天。",
+    "condition": {
+      "type": "dayReached",
+      "day": 7
+    },
+    "reward": {
+      "itemId": "water",
+      "count": 3
+    }
+  },
+  {
+    "id": "ach_survive_90",
+    "name": "九十日求生",
+    "description": "存活至末世降临后第90天。",
+    "condition": {
+      "type": "dayReached",
+      "day": 90
+    },
+    "reward": [
+      {
+        "itemId": "medicine_common",
+        "count": 3
+      },
+      {
+        "itemId": "food_bread",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "id": "ach_building_shelter_3",
+    "name": "私宅满级",
+    "description": "将私宅升至3级。",
+    "condition": {
+      "type": "buildingLevel",
+      "buildingId": "shelter",
+      "level": 3
+    },
+    "reward": [
+      {
+        "itemId": "material_iron",
+        "count": 5
+      },
+      {
+        "gold": 1000
+      }
+    ]
+  },
+  {
+    "id": "ach_building_workshop_2",
+    "name": "工坊满级",
+    "description": "将工坊升至2级。",
+    "condition": {
+      "type": "buildingLevel",
+      "buildingId": "workshop",
+      "level": 2
+    },
+    "reward": {
+      "itemId": "material_iron",
+      "count": 3
+    }
+  },
+  {
+    "id": "ach_ending_home_steady",
+    "name": "家园稳固",
+    "description": "达成家园稳固结局。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_home_steady"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_met_merchant",
+    "name": "结识六爷",
+    "description": "与游商六爷相识。",
+    "condition": {
+      "type": "flag",
+      "key": "flag_met_merchant"
+    },
+    "reward": {
+      "gold": 200
+    }
+  },
+  {
+    "id": "ach_met_hexian",
+    "name": "结识贺闲",
+    "description": "与贺闲相识。",
+    "condition": {
+      "type": "flag",
+      "key": "flag_met_hexian"
+    },
+    "reward": {
+      "itemId": "food_bread",
+      "count": 1
+    }
+  },
+  {
+    "id": "ach_met_baique",
+    "name": "结识白鹊",
+    "description": "与白鹊相识。",
+    "condition": {
+      "type": "flag",
+      "key": "flag_met_baique"
+    },
+    "reward": {
+      "itemId": "water",
+      "count": 1
+    }
+  },
+  {
+    "id": "ach_known_5",
+    "name": "人脉初成",
+    "description": "结识至少5名NPC。",
+    "condition": {
+      "type": "knownNpcCount",
+      "min": 5
+    },
+    "reward": {
+      "itemId": "water",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_friend_101",
+    "name": "莫逆之交",
+    "description": "与任意NPC好感度达到101。",
+    "condition": {
+      "type": "npcAffection",
+      "value": 101
+    },
+    "reward": {
+      "itemId": "medicine_common",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_friend_201",
+    "name": "生死不离",
+    "description": "与任意NPC好感度达到201。",
+    "condition": {
+      "type": "npcAffection",
+      "value": 201
+    },
+    "reward": [
+      {
+        "itemId": "medicine_common",
+        "count": 3
+      },
+      {
+        "gold": 500
+      }
+    ]
+  },
+  {
+    "id": "ach_quest_doctor",
+    "name": "苏茗的药材",
+    "description": "完成苏茗的稀有药材委托。",
+    "condition": {
+      "type": "flag",
+      "key": "doctor_herb_delivered"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_quest_soldier",
+    "name": "秦风的酒",
+    "description": "完成秦风的汾酒委托。",
+    "condition": {
+      "type": "flag",
+      "key": "soldier_quest_delivered"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_quest_hexian",
+    "name": "贺闲的琴谱",
+    "description": "完成贺闲的琴谱委托。",
+    "condition": {
+      "type": "flag",
+      "key": "hexian_quest_delivered"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_quest_three",
+    "name": "小委托达人",
+    "description": "完成任意3名NPC的小委托。",
+    "condition": {
+      "type": "flagCountOf",
+      "keys": [
+        "doctor_herb_delivered",
+        "soldier_quest_delivered",
+        "hexian_quest_delivered",
+        "baique_quest_delivered",
+        "jiangtang_quest_delivered",
+        "muqingrou_quest_delivered",
+        "kangyanbie_quest_delivered",
+        "yuejiahe_quest_delivered",
+        "fangziyou_quest_delivered",
+        "duanfangxun_quest_delivered",
+        "duanyan_quest_delivered"
+      ],
+      "min": 3
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_mainline_1",
+    "name": "主线·第一章",
+    "description": "完成主线第一章。",
+    "condition": {
+      "type": "flag",
+      "key": "mainline_1_done"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_mainline_2",
+    "name": "主线·第二章",
+    "description": "完成主线第二章。",
+    "condition": {
+      "type": "flag",
+      "key": "mainline_2_done"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_mainline_3",
+    "name": "主线·第三章",
+    "description": "完成主线第三章。",
+    "condition": {
+      "type": "flag",
+      "key": "mainline_3_done"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_mainline_4",
+    "name": "主线·第四章",
+    "description": "完成主线第四章。",
+    "condition": {
+      "type": "flag",
+      "key": "mainline_4_done"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_180days",
+    "name": "一百八十日",
+    "description": "达成一百八十日幸存结局。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_180days"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_friends",
+    "name": "挚友相伴",
+    "description": "达成挚友相伴结局。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_friends"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_builder",
+    "name": "建设者",
+    "description": "达成建设者结局。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_builder"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_hero",
+    "name": "英雄",
+    "description": "达成英雄结局。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_hero"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_mercy",
+    "name": "宽恕",
+    "description": "达成宽恕结局。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_mercy"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_ruthless",
+    "name": "无情",
+    "description": "达成无情结局。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_ruthless"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_starve",
+    "name": "饿殍",
+    "description": "因饥饿而终。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_starve"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_exhausted",
+    "name": "力竭",
+    "description": "因体力耗尽而终。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_exhausted"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_ending_depressed",
+    "name": "心灰",
+    "description": "因心情崩溃而终。",
+    "condition": {
+      "type": "flag",
+      "key": "ending_depressed"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_items_20",
+    "name": "家底丰厚",
+    "description": "背包物品种类达到20种。",
+    "condition": {
+      "type": "itemTypes",
+      "count": 20
+    },
+    "reward": {
+      "itemId": "medicine_common",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_gold_1brick",
+    "name": "一砖金",
+    "description": "拥有1砖金（10000）。",
+    "condition": {
+      "type": "goldReached",
+      "min": 10000
+    },
+    "reward": {
+      "itemId": "medicine_common",
+      "count": 1
+    }
+  },
+  {
+    "id": "ach_gold_10brick",
+    "name": "十砖金",
+    "description": "拥有10砖金（100000）。",
+    "condition": {
+      "type": "goldReached",
+      "min": 100000
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_roll_20",
+    "name": "骰子宗师",
+    "description": "累计完成20次骰子判定。",
+    "condition": {
+      "type": "rollCount",
+      "min": 20
+    },
+    "reward": {
+      "itemId": "medicine_common",
+      "count": 2
+    }
+  },
+  {
+    "id": "ach_tiance_awaken",
+    "name": "天策觉醒",
+    "description": "完成天策觉醒。",
+    "condition": {
+      "type": "flag",
+      "key": "flag_tiance_awaken_done"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_linwan_sight",
+    "name": "末世前一面",
+    "description": "末世前见过林婉清。",
+    "condition": {
+      "type": "flag",
+      "key": "pre_linwan_sighted"
+    },
+    "reward": {}
+  },
+  {
+    "id": "ach_pdd_order",
+    "name": "拼夕夕用户",
+    "description": "下过拼多多订单。",
+    "condition": {
+      "type": "flag",
+      "key": "pdd_order_placed"
+    },
+    "reward": {}
+  }
+]

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">剑网三·末世重生</string>
+    <string name="title_activity_main">剑网三·末世重生</string>
+    <string name="package_name">com.jw3.apocalypse</string>
+    <string name="custom_url_scheme">com.jw3.apocalypse</string>
+</resources>
